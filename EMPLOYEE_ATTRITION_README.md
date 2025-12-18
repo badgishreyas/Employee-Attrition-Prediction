@@ -22,8 +22,8 @@ This project implements an AI-driven HR analytics system for predicting employee
 
 ## 🚀 Demo
 
-- **Live Application**: [Link to deployed app]
-- **Video Demo**: [Link to demonstration video]
+- **Live Application**: [https://employee-attrition-prediction-sys.streamlit.app/<img width="468" height="27" alt="image" src="https://github.com/user-attachments/assets/8887b13d-6424-47af-aef3-f86eb74b230f" />]
+- **Video Demo**: [Employee Attrition.mp4<img width="468" height="50" alt="image" src="https://github.com/user-attachments/assets/b9523e7c-6c2f-4b14-a160-b7d7f91fbf55" />]
 
 ## 📊 Dataset
 
